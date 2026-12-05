@@ -1,0 +1,9 @@
+{
+  "name": "day16-node-app",
+  "version": "1.0.0",
+  "description": "Production-minded Dockerfile lab",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
