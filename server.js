@@ -8,7 +8,11 @@ const server = http.createServer((req, res) => {
     res.end(`<h1>Day 21 - ${APP_MODE} Mode</h1>`);
 });
 
-server.listen(PORT, "0.0.0.0", () => {
-    console.log(`Application running on port ${PORT}`);
-    console.log(`Application mode: ${APP_MODE}`);
-});
+if (require.main === module) {
+    server.listen(PORT, "0.0.0.0", () => {
+        console.log(`Application running on port ${PORT}`);
+        console.log(`Application mode: ${APP_MODE}`);
+    });
+}
+
+module.exports = server;
