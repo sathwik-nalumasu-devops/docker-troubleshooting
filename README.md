@@ -185,3 +185,10 @@ A subsequent Node.js health-check command also failed because of shell quoting.
 | `docker network inspect <network>` | Inspect network configuration |
 | `docker stats` | Monitor container resource usage |
 
+
+
+
+
+## CI/CD Validation
+
+This project uses GitHub Actions to run automated tests on every push and pull request.
