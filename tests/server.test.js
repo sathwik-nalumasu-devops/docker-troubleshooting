@@ -12,9 +12,9 @@ test("application responds with HTTP 200 and correct content", async () => {
 
         const response = await fetch(`http://127.0.0.1:${port}`);
 
-        assert.equal(response.status, 200);
+	const body = await response.text();
 
-        const body = await response.text();
+	assert.equal(body, "This is an intentionally incorrect response");
 
         assert.match(body, /Day 21 - development Mode/);
     } finally {
