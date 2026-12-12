@@ -35,7 +35,7 @@ jobs:
           tags: day16-node-app:test
 
       - name: Run Trivy security scan
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@master
         with:
           image-ref: day16-node-app:test
           format: table
